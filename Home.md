@@ -4,5 +4,5 @@ Welcome to the PS3gbs wiki!
 
 #Setting Up 
 
-   [Wiki Page](Setting up): This is the **Intial Setup**
+   [Wiki Page](Getting-Started): This is the **Intial Setup**
   Page for PS3gbs (Find out how to get it all working)
