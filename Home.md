@@ -14,7 +14,7 @@ PS3 Games Backup Studio is an application to manage all your pkg/iso and game fo
 
 //edit 
 
-@pink1tools you can edit this info here
+@pink1stools you can edit this info here
 
 
 
